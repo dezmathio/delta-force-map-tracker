@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-09T16:20:30Z",
+  "updated_at": "2026-12-10T00:41:11Z",
   "source": "DfTools/GetPrivateRoomKey",
   "codes": [
     {
       "map": "Zero Dam",
       "key": "zero_dam",
-      "code": "9669"
+      "code": "0713"
     },
     {
       "map": "Layali Grove",
       "key": "longbow_valley",
-      "code": "4095"
+      "code": "0402"
     },
     {
       "map": "Brakkesh",
       "key": "bakshe",
-      "code": "6775"
+      "code": "0841"
     },
     {
       "map": "Space City",
       "key": "spaceport",
-      "code": "8189"
+      "code": "0239"
     },
     {
       "map": "Tide Prison",
       "key": "tide_prison",
-      "code": "6886"
+      "code": "0535"
     },
     {
       "map": "AZ3",
       "key": "az3",
-      "code": "2193"
+      "code": "0020"
     }
   ]
 }
